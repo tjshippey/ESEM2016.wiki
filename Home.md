@@ -10,7 +10,7 @@ In order to use DefectFinderELFF you need to fill in a simple CSV properties fil
 
 When the CSV properties file has been created, to use the tool you can run it via your command line/terminal. To do this you simply use the command:
 
-**java -jar DefectFinderELFF <<<your CSV properties file>>>**
+**java -jar DefectFinderELFF _your CSV properties file_**
 
 To use ExtractorELFF:
 
